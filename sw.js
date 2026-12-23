@@ -51,11 +51,14 @@ self.addEventListener('fetch', (event) => {
     }
 
     // Assets statiques (CSS, JS, images, manifest) : Cache-first
-    if (request.destination === 'style' ||
+    // Détection d'assets indépendante du sous-dossier (ex: /subfolder/assets/...)
+    const isAsset = request.destination === 'style' ||
         request.destination === 'script' ||
         request.destination === 'image' ||
         request.destination === 'manifest' ||
-        url.pathname.startsWith('/assets/')) {
+        /\/assets\//.test(url.pathname);
+
+    if (isAsset) {
         event.respondWith(cacheFirst(request));
         return;
     }
