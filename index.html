@@ -46,7 +46,7 @@
                         <path d="M30,155 Q20,170 15,180" stroke="#2c5f2d" stroke-width="2" fill="none" stroke-linecap="round"/>
                     </g>
                     <!-- Flèche vers neurone -->
-                    <path d="M80,150 L120,150" stroke="#2c5f2d" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+                    <path d="M80,150 L120,150" stroke="#2c5f2d" stroke-width="2" fill="none" marker-end="url(#arrow-green)"/>
                     <!-- Neurone sensitif -->
                     <g class="neurone">
                         <ellipse cx="150" cy="150" rx="25" ry="12" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
@@ -61,25 +61,31 @@
                         </g>
                     </g>
                     <!-- Racine dorsale -->
-                    <path d="M250,150 L270,130" stroke="#2c5f2d" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+                    <path d="M250,150 L270,130" stroke="#2c5f2d" stroke-width="3" fill="none" marker-end="url(#arrow-green)"/>
                     <text x="275" y="125" font-size="10" fill="#1b3a1c" font-family="system-ui">Racine dorsale</text>
                     <!-- Moelle épinière -->
                     <rect x="280" y="100" width="50" height="100" fill="#fce4ec" stroke="#ad1457" stroke-width="2" rx="5"/>
                     <text x="305" y="130" text-anchor="middle" font-size="9" fill="#880e4f" font-family="system-ui">Moelle\népinière</text>
                     <text x="305" y="150" text-anchor="middle" font-size="9" fill="#880e4f" font-family="system-ui">(substance\ngrise)</text>
                     <!-- Faisceau ascendant -->
-                    <path d="M305,100 L305,50" stroke="#ad1457" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+                    <path d="M305,100 L305,50" stroke="#ad1457" stroke-width="3" fill="none" marker-end="url(#arrow-pink)"/>
                     <text x="315" y="70" font-size="9" fill="#ad1457" font-family="system-ui">Faisceau\nascendant</text>
                     <!-- Thalamus -->
                     <ellipse cx="305" cy="30" rx="25" ry="12" fill="#e3f2fd" stroke="#1565c0" stroke-width="2"/>
                     <text x="305" y="33" text-anchor="middle" font-size="9" fill="#0d47a1" font-family="system-ui">Thalamus\n(relais)</text>
                     <!-- Cortex sensitif -->
-                    <path d="M280,10 Q-10,10 -10,30" stroke="#1565c0" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+                    <path d="M280,10 Q-10,10 -10,30" stroke="#1565c0" stroke-width="3" fill="none" marker-end="url(#arrow-blue)"/>
                     <text x="10" y="25" font-size="9" fill="#1565c0" font-family="system-ui">Cortex sensitif\n(perception)</text>
-                    <!-- Définition de la flèche -->
+                    <!-- Définitions des flèches (une par couleur pour accessibilité) -->
                     <defs>
-                        <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+                        <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
                             <path d="M0,0 L0,6 L9,3 Z" fill="#2c5f2d"/>
+                        </marker>
+                        <marker id="arrow-pink" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+                            <path d="M0,0 L0,6 L9,3 Z" fill="#ad1457"/>
+                        </marker>
+                        <marker id="arrow-blue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+                            <path d="M0,0 L0,6 L9,3 Z" fill="#1565c0"/>
                         </marker>
                     </defs>
                 </svg>

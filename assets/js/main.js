@@ -124,8 +124,6 @@ function renderQuestion() {
     q.options.forEach((opt, idx) => {
         const label = document.createElement('label');
         label.className = 'option-label';
-        label.setAttribute('role', 'radio');
-        label.setAttribute('aria-checked', userAnswers[currentQuestion] === idx ? 'true' : 'false');
 
         const input = document.createElement('input');
         input.type = 'radio';
@@ -150,11 +148,6 @@ function renderQuestion() {
 function selectAnswer(index) {
     userAnswers[currentQuestion] = index;
     updateNavButtons();
-    // Mise à jour ARIA
-    const labels = elements.optionsContainer.querySelectorAll('.option-label');
-    labels.forEach((label, i) => {
-        label.setAttribute('aria-checked', i === index ? 'true' : 'false');
-    });
 }
 
 function updateProgress() {
