@@ -3,7 +3,7 @@
  * Cache-first pour assets statiques, network-first pour HTML
  * Version : incrémenter pour forcer la mise à jour
  */
-const CACHE_NAME = 'transmission-nerveuse-v2';
+const CACHE_NAME = 'transmission-nerveuse-v3';
 const STATIC_ASSETS = [
     './',
     './index.html',

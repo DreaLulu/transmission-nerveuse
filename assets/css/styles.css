@@ -36,6 +36,7 @@ a:focus, a:hover { text-decoration: underline; outline: 2px solid #1565c0; outli
     text-align: center;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
+.site-header h1 { color: #fff; }
 .header-content { max-width: 800px; margin: 0 auto; }
 .subtitle { font-size: clamp(0.9rem, 3vw, 1.1rem); font-weight: 400; opacity: 0.9; margin-top: 0.25rem; }
 
