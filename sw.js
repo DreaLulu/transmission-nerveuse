@@ -3,7 +3,7 @@
  * Cache-first pour assets statiques, network-first pour HTML
  * Version : incrémenter pour forcer la mise à jour
  */
-const CACHE_NAME = 'transmission-nerveuse-v1';
+const CACHE_NAME = 'transmission-nerveuse-v2';
 const STATIC_ASSETS = [
     './',
     './index.html',
@@ -51,11 +51,14 @@ self.addEventListener('fetch', (event) => {
     }
 
     // Assets statiques (CSS, JS, images, manifest) : Cache-first
-    if (request.destination === 'style' ||
+    // Détection d'assets indépendante du sous-dossier (ex: /subfolder/assets/...)
+    const isAsset = request.destination === 'style' ||
         request.destination === 'script' ||
         request.destination === 'image' ||
         request.destination === 'manifest' ||
-        url.pathname.startsWith('/assets/')) {
+        /\/assets\//.test(url.pathname);
+
+    if (isAsset) {
         event.respondWith(cacheFirst(request));
         return;
     }
